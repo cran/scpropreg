@@ -2,19 +2,19 @@
 \alias{scpropreg-package}
 \docType{package}
 \title{
-Simplicially Constrained Regression Models for Proportions 
+Simplicially Constrained Regression Models for Proportions
 }
 
 \description{
-Simplicially Constrained Regression Models for Proportions. The constraint is always that the betas are non-negative and sum to 1. 
+Simplicially Constrained Regression Models for Proportions. The constraint is always that the betas are non-negative and sum to 1.
 }
 
 \details{
 \tabular{ll}{
 Package: \tab scpropreg\cr
 Type: \tab Package\cr
-Version: \tab 1.0 \cr
-Date: \tab 2025-11-16 \cr
+Version: \tab 1.1 \cr
+Date: \tab 2026-03-24 \cr
 }
 }
 

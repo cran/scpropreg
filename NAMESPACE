@@ -1,6 +1,6 @@
 #useDynLib(pchc, .registration = TRUE)
 
-importFrom("quadprog", solve.QP)
+importFrom("nnsolve", fnnls)
 importFrom("Rfast", colsums, colmeans)
 importFrom("Rfast2", cls)
 
