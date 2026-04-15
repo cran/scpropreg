@@ -13,8 +13,8 @@ Simplicially Constrained Regression Models for Proportions. The constraint is al
 \tabular{ll}{
 Package: \tab scpropreg\cr
 Type: \tab Package\cr
-Version: \tab 1.1 \cr
-Date: \tab 2026-03-24 \cr
+Version: \tab 1.2 \cr
+Date: \tab 2026-04-15 \cr
 }
 }
 

@@ -1,5 +1,5 @@
-9ffc636c66663b0588a8769439b2c154 *DESCRIPTION
-57d3744e9ae086a24375ec6eb21c656b *NAMESPACE
+477573084d363c538dbe8591adfc5a03 *DESCRIPTION
+666a2a879e4f845a75ab208686ade67e *NAMESPACE
 8fb0c86ac35cbe8027a4a66c564ddb53 *R/ait.R
 c1e8d96aa197aa8e3282ab4ecce8d98c *R/jsd.R
 cc071b7986dd908cea80353a8b8742c9 *R/kld.R
@@ -9,9 +9,9 @@ ccd7b78507311c99e33b9b7262887999 *R/lsq.R
 a02930cf8de23eff7846d3940a7b2797 *R/mkld.R
 bc406faeb8a619b6a30412cc16714cee *R/mlr.R
 bd0ff60c76a3a48ab29d5f5eac115c2a *R/mlsq.R
-0d9f10dd1202bce94cc33832f9ca8b13 *R/mpcls.R
+cc78854e5947b1875f7d49cf4aafd7a2 *R/mpcls.R
 140bd16dcb3319c67356be58dc3a3bef *R/pcls.R
 26c21484eb9a25970a047dcefb06ea1c *man/kld.Rd
-c5962dc82940b0f27011a6284c5ff11c *man/mkld.Rd
-1e8deb29b41cacb54335b72a9ddecb3c *man/pcls.Rd
-d72a8195ba6563ef751d447acf3cc6f1 *man/scpropreg-package.Rd
+8fe29e584a0362ffbc32f0fbd48d6a63 *man/mkld.Rd
+024418d68f783a12091eedd72c2ee1b6 *man/pcls.Rd
+e69210e4219e5916c18f8a24adb27bf2 *man/scpropreg-package.Rd

@@ -11,12 +11,16 @@ Positive and unit sum constrained least squares.
 
 \usage{
 pcls(y, x)
-mpcls(y, x)
+mpcls(Y, x)
 }
 
 \arguments{
 \item{y}{
-The response variable. For the pcls() a numerical vector with observations, but for the mpcls() a numerical matrix.
+The response variable. For the pcls() a numerical vector with observations, but for the mpcls() a numerical matrix,
+where each columns sums to 1.
+}
+\item{Y}{
+The response variable, a numerical matrix, where each column sums to 1.
 }
 \item{x}{
 A matrix with independent variables, the design matrix.

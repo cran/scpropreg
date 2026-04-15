@@ -20,7 +20,9 @@ mlr(Y, x, tol = 1e-8, maxit = 100)
 
 \arguments{
 \item{Y}{
-The response variable, a matrix with values between 0 and 1 that sum to 1. For some functions, zero values are allowed. Every column corresponds to the food composition of a predator. The column-wise sums are equal to 1.
+The response variable, a matrix with values between 0 and 1 that sum to 1.
+For some functions, zero values are allowed. Every column corresponds to the food composition of a predator.
+The column-wise sums are equal to 1.
 }
 \item{x}{
 A matrix with independent variables, values between 0 and 1. Each column contains a prey's diet. The column-wise sums are equal to 1.
